@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Add Expense — Spendly{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="profile-page">
+    <div class="profile-inner" style="max-width:560px">
+        <h1 class="section-title" style="font-size:1.8rem;margin-bottom:1.5rem">Add Expense</h1>
+        <div class="profile-header-card">
+            <form method="POST" action="{{ url_for('add_expense_route') }}" style="width:100%">
+                <div class="form-group">
+                    <label class="form-label">Amount (&#8377;)</label>
+                    <input type="number" name="amount" step="0.01" min="0" class="form-input" placeholder="0.00" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Category</label>
+                    <select name="category" class="form-input" required>
+                        <option value="" disabled selected>Select category</option>
+                        {% for cat in categories %}
+                        <option value="{{ cat }}">{{ cat }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Date</label>
+                    <input type="date" name="date" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Description</label>
+                    <input type="text" name="description" class="form-input" placeholder="e.g. Groceries from D-Mart">
+                </div>
+                <div style="display:flex;gap:1rem;margin-top:1.5rem">
+                    <button type="submit" class="btn-primary" style="flex:1">Save Expense</button>
+                    <a href="{{ url_for('profile') }}" class="btn-edit" style="flex:1;text-align:center;padding:0.75rem">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — WatchMyMoney{% endblock %}
+
+{% block content %}
+
+<section class="terms-page">
+    <div class="terms-inner">
+        <h1>Terms and Conditions</h1>
+        <p class="terms-updated">Last updated: April 29, 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing or using WatchMyMoney (the "Service"), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the Service. These terms apply to all users of WatchMyMoney, including those using the web application and those using the MCP server integration with Claude Desktop.</p>
+
+        <h2>2. Description of Service</h2>
+        <p>WatchMyMoney is a personal expense tracking tool that allows you to log, manage, and analyse your spending. The Service includes a web application accessible via your browser, an AI-powered chat assistant (the "AI Assistant") built on the Anthropic Claude API, and an optional MCP (Model Context Protocol) server that enables integration with Claude Desktop. All features are provided for personal, non-commercial use.</p>
+
+        <h2>3. Account Registration</h2>
+        <p>To use WatchMyMoney, you must create an account by providing your full name, email address, and a password. You are responsible for maintaining the confidentiality of your login credentials and for all activity that occurs under your account. You agree to provide accurate and complete information during registration and to update it as necessary. WatchMyMoney reserves the right to suspend or terminate accounts that violate these terms.</p>
+
+        <h2>4. Use of the AI Assistant</h2>
+        <p>WatchMyMoney's AI Assistant is powered by the Anthropic Claude API. When you interact with the AI Assistant, your messages are sent to Anthropic's servers for processing. By using the AI Assistant, you acknowledge that your inputs may be processed by Anthropic in accordance with their own terms of service and privacy policy. WatchMyMoney does not control Anthropic's data handling practices. You agree not to submit any sensitive financial account credentials, government identification numbers, passwords, or other highly sensitive personal information through the AI Assistant.</p>
+
+        <h2>5. MCP Server Integration</h2>
+        <p>WatchMyMoney provides an optional standalone MCP server that allows you to connect your expense data to Claude Desktop. The MCP server runs entirely on your own machine and communicates directly with your local database file. WatchMyMoney does not transmit your expense data to any remote server when using the MCP integration. You are solely responsible for the security of your local machine and the configuration of the MCP server. By using the MCP integration, you understand that Claude Desktop is a third-party product operated by Anthropic, and any data you share with Claude Desktop is subject to Anthropic's terms.</p>
+
+        <h2>6. Your Data</h2>
+        <p>The expense data you enter into WatchMyMoney belongs to you. We do not sell, share, or monetise your personal financial data. You can delete your account at any time. Deletion of your account will permanently remove your stored data. We take reasonable technical steps to protect your data from unauthorised access, but we cannot guarantee absolute security. You are encouraged to maintain your own backups of important data.</p>
+
+        <h2>7. Acceptable Use</h2>
+        <p>You agree to use WatchMyMoney only for lawful purposes and in a manner consistent with these terms. You must not attempt to gain unauthorised access to any part of the Service, interfere with or disrupt the Service, reverse engineer any part of the software, or use the Service in any way that could damage, disable, or impair it. Automated scraping, bulk data extraction, or any use of the Service that places an unreasonable load on our infrastructure is prohibited.</p>
+
+        <h2>8. Disclaimer of Warranties</h2>
+        <p>WatchMyMoney is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not warrant that the Service will be uninterrupted, error-free, or completely accurate. Expense summaries and AI-generated responses are for informational purposes only and should not be relied upon as financial advice. You are solely responsible for any financial decisions you make based on information displayed in the app.</p>
+
+        <h2>9. Limitation of Liability</h2>
+        <p>To the fullest extent permitted by applicable law, WatchMyMoney and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of data, loss of income, or any financial losses arising from your use of or inability to use the Service. Our total liability to you for any claims arising from use of the Service shall not exceed the amount you paid to use the Service in the twelve months preceding the claim.</p>
+
+        <h2>10. Modifications to the Service</h2>
+        <p>We reserve the right to modify, suspend, or discontinue any part of the Service at any time without notice. We are not liable to you or any third party for any modification, suspension, or discontinuation of the Service.</p>
+
+        <h2>11. Changes to These Terms</h2>
+        <p>We may update these Terms and Conditions from time to time. When we do, we will update the date at the top of this page. Continued use of WatchMyMoney after changes are posted constitutes your acceptance of the revised terms. We encourage you to review this page periodically.</p>
+
+        <h2>12. Contact</h2>
+        <p>If you have any questions about these Terms and Conditions, please contact us at <a href="mailto:legal@watchmymoney.app" style="color: var(--ink); font-weight: 600;">legal@watchmymoney.app</a> or open an issue on our GitHub repository at <a href="https://github.com/Prakharanand000/WatchMyMoney" target="_blank" style="color: var(--ink); font-weight: 600;">github.com/Prakharanand000/WatchMyMoney</a>.</p>
+    </div>
+</section>
+
+{% endblock %}
