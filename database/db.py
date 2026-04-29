@@ -3,7 +3,12 @@ import sqlite3
 
 from werkzeug.security import generate_password_hash
 
-DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "watchmymoney.db")
+# On Render (and similar platforms), use /tmp for writable storage.
+# Locally, keep the db in the project root.
+if os.environ.get("RENDER"):
+    DB_PATH = "/tmp/watchmymoney.db"
+else:
+    DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "watchmymoney.db")
 
 
 def get_db():
